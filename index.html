@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Math Defender</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <header>
+        <h1>Math Defender</h1>
+        <p>Use the level target and zap only the monster with the right math answer!</p>
+      </header>
+
+      <section class="hud">
+        <div><strong>Wave:</strong> <span id="waveValue">1</span></div>
+        <div><strong>Lives:</strong> <span id="livesValue">3</span></div>
+        <div><strong>Score:</strong> <span id="scoreValue">0</span></div>
+        <div><strong>Target:</strong> <span id="targetValue">?</span></div>
+      </section>
+
+      <section class="controls">
+        <label for="weaponSelect">Weapon:</label>
+        <select id="weaponSelect">
+          <option value="peaBlaster">Pea Blaster (fast)</option>
+          <option value="foamCannon">Foam Cannon (steady)</option>
+          <option value="starLauncher">Star Launcher (power)</option>
+        </select>
+
+        <button id="coverBtn" type="button">Pop Out of Cover</button>
+      </section>
+
+      <section class="arena">
+        <div class="cover" id="coverState">Behind Cover</div>
+        <div class="monsters" id="monsters"></div>
+      </section>
+
+      <section class="status">
+        <p id="message">Get ready!</p>
+        <button id="nextWaveBtn" type="button" hidden>Start Next Wave</button>
+      </section>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>
