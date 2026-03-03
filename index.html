@@ -3,14 +3,14 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Math Defender</title>
+    <title>Math Defender 3D</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
     <main class="game-shell">
       <header>
-        <h1>Math Defender</h1>
-        <p>Use the level target and zap only the monster with the right math answer!</p>
+        <h1>Math Defender 3D</h1>
+        <p>Click the 3D monster with the matching math answer before it reaches you.</p>
       </header>
 
       <section class="hud">
@@ -32,8 +32,8 @@
       </section>
 
       <section class="arena">
+        <canvas id="gameCanvas" aria-label="3D game arena"></canvas>
         <div class="cover" id="coverState">Behind Cover</div>
-        <div class="monsters" id="monsters"></div>
       </section>
 
       <section class="status">
@@ -42,6 +42,6 @@
       </section>
     </main>
 
-    <script src="game.js"></script>
+    <script type="module" src="game.js"></script>
   </body>
 </html>
